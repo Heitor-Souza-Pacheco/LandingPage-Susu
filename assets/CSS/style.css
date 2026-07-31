@@ -1,0 +1,179 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.navegacao{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding-top: 2rem;
+    background-color: #180453;
+    padding-bottom: 2rem;
+    color: white;
+}
+
+.pesquisa{
+    border-radius: 15px;
+    outline: none;
+    border: none;
+    padding: 1rem 2rem;
+}
+
+.usuario{
+    width: 60px;
+}
+
+.hero{
+    display: flex;
+    gap: 17rem;
+    padding-top: 5rem;
+    padding-left: 15rem;
+    background-color: aliceblue;
+}
+
+.direita{
+    display: flex;
+    flex-direction: column;
+}
+
+.direita h1{
+    font-size: 50px;
+    width: 400px;
+    margin-top: 3rem;
+}
+
+.frase{
+    font-size: 20px;
+    margin-top: 2rem;
+}
+
+.titulo{
+    background-color: rgb(44, 138, 215);
+    padding: 1rem 2rem;
+    border-radius: 20px;
+    color: white;
+    font-size: 18px;
+    width: 180px;
+}
+
+span{
+    color: rgb(21, 129, 230);
+}
+
+.botoes{
+    display: flex;
+    gap: 2rem;
+}
+
+.botoes button{
+    border: none;
+    background-color: rgb(44, 138, 215);
+    padding: 1rem 2rem;
+    border-radius: 20px;
+    color: white;
+    font-size: 17px;
+    margin-top: 5rem;
+}
+
+.celular{
+    width: 750px;
+    margin-top: -6rem;
+}
+
+.linha img{
+    width: 100px;
+}
+
+.foco{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 5rem;
+}
+
+.linha{
+    display: flex;
+    gap: 15rem;
+    justify-content: center;
+    margin-top: 3rem;
+}
+
+.foco-titulo{
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.linha div{
+    background-color: aliceblue;
+    padding: 5rem 5rem;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.linha p{
+    font-size: 19px;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.linha button{
+    border: none;
+    border-radius: 15px;
+    background-color: #4c2ea8;
+    padding: 1rem 1.5rem;
+    color: white;
+    font-size: 18px;
+}
+
+.xiaomi{
+    height: 130px;
+}
+
+.samsung{
+    height: 130px;
+}
+
+.avaliacao{
+    width: 250px;
+}
+
+footer{
+    background-color: #180453;
+    color: white;
+    display: flex;
+    gap: 30rem;
+    justify-content: center;
+    padding-left: 7rem;
+    margin-top: 4rem;
+    padding-bottom: 3rem;
+}
+
+.imagens img{
+    width: 60px;
+}
+.imagens{
+    display: flex;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.rodape {
+    display: flex;
+    flex-direction: column;
+    margin-top: 2rem;
+}
+
+.rodape h2{
+    font-size: 30px;
+}
+
+.rodape p{
+    margin-top: 2rem;
+    width: 200px;
+    font-size: 18px;
+}
